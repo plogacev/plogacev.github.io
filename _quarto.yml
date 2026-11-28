@@ -3,6 +3,7 @@ project:
   output-dir: docs
   render:
     - "**/*.qmd"
+    - "!blog/pricedist_changepoints/index_bak.qmd"
   resources:
     - google80633a22d46b507f.html
 

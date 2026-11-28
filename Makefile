@@ -1,7 +1,7 @@
 .PHONY: all render clean preview
 
 all: render
-	git add docs/
+	git add docs/ _freeze/
 	git status
 
 render:
