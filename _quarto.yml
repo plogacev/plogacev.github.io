@@ -3,7 +3,7 @@ project:
   output-dir: docs
   render:
     - "**/*.qmd"
-    - "!blog/pricedist_changepoints/index_bak.qmd"
+    - "!projects/pricedist_changepoints/index_bak.qmd"
   resources:
     - google80633a22d46b507f.html
 
@@ -30,9 +30,6 @@ website:
       - text: Projects
         aria-label: "Projects"
         href: projects/index.qmd
-      - text: Blog
-        aria-label: "Blog"
-        href: blog/index.qmd
       - text: Contact
         aria-label: "Contact"
         href: contact.qmd

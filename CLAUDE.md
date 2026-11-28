@@ -21,8 +21,7 @@ quarto preview
 - `_quarto.yml` - Site configuration
 - `index.qmd` - Homepage
 - `about/` - About page
-- `projects/` - Project portfolio
-- `blog/` - Blog posts
+- `projects/` - Project portfolio (worked examples; formerly `blog/`, before that `case-studies/`)
 - `contact.qmd` - Contact page
 - `assets/css/custom.scss` - Custom styling
 - `docs/` - Generated output (GitHub Pages)

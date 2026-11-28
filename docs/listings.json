@@ -1,15 +1,11 @@
 [
   {
     "listing": "/projects/index.html",
-    "items": []
-  },
-  {
-    "listing": "/blog/index.html",
     "items": [
-      "/blog/stockouts/index.html",
-      "/blog/pricedist_elicitation/index.html",
-      "/blog/pricedist_changepoints/index.html",
-      "/blog/time_series_analysis_1/index.html"
+      "/projects/stockouts/index.html",
+      "/projects/pricedist_elicitation/index.html",
+      "/projects/pricedist_changepoints/index.html",
+      "/projects/time_series_analysis_1/index.html"
     ]
   }
 ]

@@ -8,14 +8,14 @@
 /_environment
 
 # Obsolete per-document figure dirs in source (superseded by _freeze/)
-blog/**/*_files/
+projects/**/*_files/
 
 .DS_Store
 
 # Local backups for the changepoint post (kept on disk, not published)
-blog/pricedist_changepoints/bak/
-blog/pricedist_changepoints/index_bak.qmd
-_freeze/blog/pricedist_changepoints/index_bak/
+projects/pricedist_changepoints/bak/
+projects/pricedist_changepoints/index_bak.qmd
+_freeze/projects/pricedist_changepoints/index_bak/
 
 # Word exports (local only, not published)
 *.docx

@@ -1,20 +1,19 @@
 ---
 title: "Projects"
 pagetitle: "Pavel Logačev - Projects"
-description: "Selected data science projects including demand modeling, price optimization, forecasting, and causal inference. Details anonymized for client confidentiality."
-subtitle: "Selected data science and modeling projects"
+description: "Worked examples of statistical modeling for pricing, demand, and inventory problems: Bayesian changepoint detection, hidden-Markov stockout detection, state-space elasticity models, and LLM-based price elicitation."
+subtitle: "Worked examples on synthetic and public data"
 listing:
   contents:
     - "*/index.qmd"
-    - "*/index.markdown"
   sort: date desc
   type: grid
   categories: false
   sort-ui: false
   filter-ui: false
-  fields: [title, subtitle, image]
-  image-height: "200"
+  fields: [image, title, subtitle, categories]
+  image-height: 180px
 page-layout: full
 ---
 
-Selected examples of data science work. Details are anonymized to protect client confidentiality.
+Self-contained studies of statistical methods for pricing, demand, and inventory problems, each built on synthetic or public data and published with its code.

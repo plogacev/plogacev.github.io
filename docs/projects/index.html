@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Selected data science projects including demand modeling, price optimization, forecasting, and causal inference. Details anonymized for client confidentiality.">
+<meta name="description" content="Worked examples of statistical modeling for pricing, demand, and inventory problems: Bayesian changepoint detection, hidden-Markov stockout detection, state-space elasticity models, and LLM-based price elicitation.">
 
 <title>Pavel Logačev - Projects – Pavel Logačev</title>
 <style>
@@ -81,9 +81,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-image',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-title','listing-subtitle','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -179,11 +179,17 @@ window.Quarto = {
 </script>
 
 <meta property="og:title" content="Pavel Logačev - Projects">
-<meta property="og:description" content="Selected data science projects including demand modeling, price optimization, forecasting, and causal inference. Details anonymized for client confidentiality.">
+<meta property="og:description" content="Worked examples of statistical modeling for pricing, demand, and inventory problems: Bayesian changepoint detection, hidden-Markov stockout detection, state-space elasticity models, and LLM-based price elicitation.">
+<meta property="og:image" content="https://plogacev.github.io/projects/pricedist_elicitation/images/thumbnail.png">
 <meta property="og:site_name" content="Pavel Logačev">
+<meta property="og:image:height" content="1152">
+<meta property="og:image:width" content="1152">
 <meta name="twitter:title" content="Pavel Logačev - Projects">
-<meta name="twitter:description" content="Selected data science projects including demand modeling, price optimization, forecasting, and causal inference. Details anonymized for client confidentiality.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="Worked examples of statistical modeling for pricing, demand, and inventory problems: Bayesian changepoint detection, hidden-Markov stockout detection, state-space elasticity models, and LLM-based price elicitation.">
+<meta name="twitter:image" content="https://plogacev.github.io/projects/pricedist_elicitation/images/thumbnail.png">
+<meta name="twitter:image-height" content="1152">
+<meta name="twitter:image-width" content="1152">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -212,10 +218,6 @@ window.Quarto = {
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../blog/index.html"> 
-<span class="menu-text">Blog</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../contact.html"> 
 <span class="menu-text">Contact</span></a>
   </li>  
@@ -239,12 +241,12 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Projects</h1>
-<p class="subtitle lead">Selected data science and modeling projects</p>
+<p class="subtitle lead">Worked examples on synthetic and public data</p>
 </div>
 
 <div>
   <div class="description">
-    Selected data science projects including demand modeling, price optimization, forecasting, and causal inference. Details anonymized for client confidentiality.
+    Worked examples of statistical modeling for pricing, demand, and inventory problems: Bayesian changepoint detection, hidden-Markov stockout detection, state-space elasticity models, and LLM-based price elicitation.
   </div>
 </div>
 
@@ -261,14 +263,117 @@ window.Quarto = {
 </header>
 
 
-<p>Selected examples of data science work. Details are anonymized to protect client confidentiality.</p>
+<p>Self-contained studies of statistical methods for pricing, demand, and inventory problems, each built on synthetic or public data and published with its code.</p>
 
 
 
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="YmF5ZXNpYW4lMkNobW0lMkN0aW1lLXNlcmllcyUyQ2ludmVudG9yeQ==" data-listing-date-sort="1752444000000" data-listing-file-modified-sort="1782908694833" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2319">
+<a href="../projects/stockouts/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/stockouts/images/hmm_complete.svg" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+A Hidden-Markov Model of Stockout Detection
+</h5>
+<div class="card-subtitle listing-subtitle">
+Bayesian HMM for detecting unobserved inventory outages
+</div>
+<div class="listing-categories">
 
+<div class="listing-category" onclick="window.quartoListingCategory('YmF5ZXNpYW4='); return false;">bayesian</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('aG1t'); return false;">hmm</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('dGltZS1zZXJpZXM='); return false;">time-series</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('aW52ZW50b3J5'); return false;">inventory</div>
+
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="bGxtJTJDcHJpY2luZyUyQ2VsaWNpdGF0aW9u" data-listing-date-sort="1752098400000" data-listing-file-modified-sort="1777630655245" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="22" data-listing-word-count-sort="4238">
+<a href="../projects/pricedist_elicitation/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/pricedist_elicitation/images/thumbnail.png" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Price Distribution Elicitation from an LLM
+</h5>
+<div class="card-subtitle listing-subtitle">
+Using GPT-4o to estimate plausible price ranges for products
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('bGxt'); return false;">llm</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJpY2luZw=='); return false;">pricing</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZWxpY2l0YXRpb24='); return false;">elicitation</div>
+
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="YmF5ZXNpYW4lMkNjaGFuZ2Vwb2ludC1kZXRlY3Rpb24lMkNwcmljaW5n" data-listing-date-sort="1751234400000" data-listing-file-modified-sort="1784469610045" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="28" data-listing-word-count-sort="5582">
+<a href="../projects/pricedist_changepoints/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/pricedist_changepoints/images/thumbnail.png" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Bayesian Changepoint Detection on Price Histograms
+</h5>
+<div class="card-subtitle listing-subtitle">
+Detecting structural changes in pricing regimes
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('YmF5ZXNpYW4='); return false;">bayesian</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Y2hhbmdlcG9pbnQtZGV0ZWN0aW9u'); return false;">changepoint-detection</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('cHJpY2luZw=='); return false;">pricing</div>
+
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="YmF5ZXNpYW4lMkNzdGF0ZS1zcGFjZSUyQ3RpbWUtc2VyaWVzJTJDZWxhc3RpY2l0eQ==" data-listing-date-sort="1751234400000" data-listing-file-modified-sort="1777630672501" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="128">
+<a href="../projects/time_series_analysis_1/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="../projects/time_series_analysis_1/images/thumbnail.png" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Local-level state-space model with sparse state innovations for elasticity analysis
+</h5>
+<div class="card-subtitle listing-subtitle">
+Bayesian decomposition of sales dynamics with NumPyro
+</div>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('YmF5ZXNpYW4='); return false;">bayesian</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('c3RhdGUtc3BhY2U='); return false;">state-space</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('dGltZS1zZXJpZXM='); return false;">time-series</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('ZWxhc3RpY2l0eQ=='); return false;">elasticity</div>
+
+</div>
+</div>
+</div></a>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div><a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
